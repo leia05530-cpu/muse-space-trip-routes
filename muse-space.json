@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "出行路线合集",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "摩托路线",
+    "散步路线",
+    "钓鱼记录"
+  ],
+  "summary": "摩托算加油、散步摇路线、钓鱼进水槽",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
